@@ -1,5 +1,12 @@
 # Análisis de Riesgo Crediticio y Cartera
 
+**¿En qué perfiles se concentran los préstamos vencidos y cuánto pesan los atrasos prolongados?** Modelé en SQLite una cartera sintética de 9.000 préstamos y armé un tablero en Power BI. Al corte del 31 de julio de 2026 encontré dos patrones en la simulación.
+
+- En la banda de riesgo alto, el 30,24 % de los préstamos estaba vencido. En la de riesgo bajo, el 6,95 %. La diferencia entre ambas fue de 23,29 puntos porcentuales.
+- De las 699 cuotas impagas al corte, 380 acumulaban 90 días de atraso o más (54,4 %).
+
+![Tablero de Power BI con indicadores de vencimiento y riesgo por banda de score y canal](imagenes/resumen_ejecutivo.png)
+
 Proyecto de análisis de una cartera crediticia sintética orientado a identificar patrones de riesgo, mora, exposición y cobranzas mediante **SQL, SQLite, DBeaver y Power BI**.
 
 > **Importante:** el dataset es sintético y fue diseñado para simular relaciones controladas entre perfil crediticio, capacidad de pago y comportamiento. Los resultados describen este escenario simulado y no deben interpretarse como conclusiones causales sobre una cartera real.
